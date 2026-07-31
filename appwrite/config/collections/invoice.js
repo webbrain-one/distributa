@@ -21,7 +21,7 @@ module.exports = {
     {
       key: "title",
       type: "string",
-      required: true,
+      required: false,
       array: false,
       size: 100,
       default: null,
